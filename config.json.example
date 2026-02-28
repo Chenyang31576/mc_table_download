@@ -1,0 +1,29 @@
+{
+  "database": {
+    "access_id": "YOUR_ALIYUN_ACCESS_ID",
+    "access_key": "YOUR_ALIYUN_ACCESS_KEY",
+    "project": "your_maxcompute_project",
+    "endpoint": "https://service.cn-shanghai.maxcompute.aliyun.com/api"
+  },
+  "export": {
+    "output_path": "C:\\Users\\YourName\\Desktop",
+    "file_format": "xlsx",
+    "include_timestamp": true,
+    "sheet_name_max_length": 31
+  },
+  "download_tasks": [
+    {
+      "name": "示例任务",
+      "sql_file": "sql/example.sql",
+      "filename": "example_output",
+      "description": "示例SQL查询任务"
+    }
+  ],
+  "settings": {
+    "max_records_warning": 50000,
+    "progress_interval": 1000,
+    "log_level": "INFO",
+    "auto_confirm_small_datasets": false,
+    "small_dataset_threshold": 1000
+  }
+}
